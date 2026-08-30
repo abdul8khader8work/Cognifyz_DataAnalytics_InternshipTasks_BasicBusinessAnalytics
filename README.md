@@ -274,8 +274,8 @@ openpyxl>=3.1
 ## Contact & Links
 
 **Abdul Khader** - Data Analyst Intern  
-[LinkedIn](https://linkedin.com/in/abdul8khader8work)  
-abdul8khader8work@gmail.com  
+[[LinkedIn][https://www.linkedin.com/in/syed-abdul-khader-087026361?utm_source=share_via&utm_content=profile&utm_medium=member_android  ]
+syedabdulkhader190@gmail.com  
 [GitHub Portfolio](https://github.com/abdul8khader8work)  
 [Tableau Public](https://public.tableau.com/app/abdul8khader8work) *(coming soon)*
 
