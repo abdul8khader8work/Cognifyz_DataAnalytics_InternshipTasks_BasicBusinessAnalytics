@@ -1,0 +1,735 @@
+Restaurant Name,Count,Cities,Countries
+Cafe Coffee Day,83,"Faridabad, Ghaziabad, Gurgaon, New Delhi, Noida",1
+Domino's Pizza,79,"Aurangabad, Faridabad, Ghaziabad, Gurgaon, Ludhiana",1
+Subway,63,"Allahabad, Faridabad, Gurgaon, New Delhi, Noida",1
+Green Chick Chop,51,"Faridabad, Gurgaon, New Delhi, Noida",1
+McDonald's,48,"Allahabad, Faridabad, Ghaziabad, Gurgaon, New Delhi",1
+Keventers,34,"Faridabad, Gurgaon, New Delhi, Noida",1
+Pizza Hut,30,"Sharjah, Agra, Allahabad, Bhopal, Gurgaon","214, 1"
+Giani,29,"Faridabad, Gurgaon, New Delhi, Noida",1
+Baskin Robbins,28,"Faridabad, Ghaziabad, Gurgaon, New Delhi, Noida",1
+Barbeque Nation,26,"Dubai, Bhubaneshwar, Chandigarh, Chennai, Coimbatore","214, 1"
+Dunkin' Donuts,22,"Faridabad, Ghaziabad, Gurgaon, New Delhi, Noida",1
+Barista,22,"Ghaziabad, Gurgaon, New Delhi, Noida",1
+Giani's,22,"Faridabad, Gurgaon, New Delhi",1
+Pind Balluchi,20,"Agra, Allahabad, Ghaziabad, Gurgaon, New Delhi",1
+Costa Coffee,20,"Ghaziabad, Gurgaon, New Delhi, Noida",1
+Wah Ji Wah,19,"Gurgaon, New Delhi, Noida",1
+Twenty Four Seven,19,"Faridabad, New Delhi, Noida",1
+Sagar Ratna,19,"Allahabad, Gurgaon, Mangalore, New Delhi, Noida",1
+Pizza Hut Delivery,19,"Gurgaon, New Delhi, Noida",1
+Chaayos,18,"Gurgaon, New Delhi, Noida",1
+Republic of Chicken,18,"Faridabad, Gurgaon, New Delhi, Noida",1
+KFC,18,"Allahabad, Faridabad, Gurgaon, Nagpur, New Delhi",1
+Starbucks,18,"Gurgaon, New Delhi, Noida, ��stanbul","1, 208"
+Burger King,16,"Ghaziabad, Gurgaon, New Delhi, Noida, Varanasi",1
+Haldiram's,16,"Ghaziabad, Gurgaon, New Delhi, Noida",1
+Shree Rathnam,15,"Faridabad, Gurgaon, New Delhi, Noida",1
+Moti Mahal Delux,14,"Allahabad, Gurgaon, New Delhi",1
+Aggarwal Sweets,14,New Delhi,1
+Frontier,14,"Faridabad, Gurgaon, New Delhi",1
+Bikanervala,14,"Gurgaon, New Delhi, Noida",1
+Bikaner Sweets,13,"Gurgaon, New Delhi",1
+Karim's,13,"Chandigarh, Gurgaon, New Delhi, Noida",1
+Behrouz Biryani,13,"Gurgaon, New Delhi, Noida",1
+Chicago Pizza,12,"Faridabad, Gurgaon, New Delhi, Noida",1
+Apni Rasoi,12,"Gurgaon, New Delhi",1
+"34, Chowringhee Lane",12,New Delhi,1
+Madras Cafe,11,"Gurgaon, New Delhi",1
+Wow! Momo,11,"Gurgaon, New Delhi, Noida",1
+Burger Point,11,"Faridabad, Gurgaon, New Delhi",1
+Gopala,10,"Gurgaon, New Delhi, Noida",1
+Cocoberry,9,"New Delhi, Noida",1
+Shama Chicken Corner,9,"Gurgaon, New Delhi, Noida",1
+Sardar A Pure Meat Shop,9,"Faridabad, New Delhi",1
+Yo! China,9,"Faridabad, Guwahati, New Delhi, Noida",1
+Nirula's Ice Cream,9,New Delhi,1
+Berco's,9,"Faridabad, New Delhi, Noida",1
+Chowringhee,8,New Delhi,1
+Ovenstory Pizza,8,"Gurgaon, New Delhi, Noida",1
+Kebab Xpress,8,"Faridabad, Ghaziabad, New Delhi, Noida",1
+Faasos,8,"Gurgaon, New Delhi, Noida",1
+Punjabi Chaap Corner,8,New Delhi,1
+Angels in my Kitchen,8,"Gurgaon, New Delhi, Noida",1
+Punjabi Tadka,8,"Gurgaon, New Delhi, Noida",1
+Tibb's Frankie,7,"Gurgaon, New Delhi, Noida",1
+Mocha,7,"Ahmedabad, Chandigarh, Guwahati, Indore, Lucknow",1
+BTW,7,New Delhi,1
+Tpot,7,"Gurgaon, New Delhi, Noida",1
+Chinese Hut,7,New Delhi,1
+Slice of Italy,7,"New Delhi, Noida",1
+China Town,7,"New Delhi, Noida",1
+Nazeer Foods,7,"New Delhi, Noida",1
+The Yellow Chilli,7,"Amritsar, Indore, Ludhiana, New Delhi, Noida",1
+RollsKing,7,"New Delhi, Noida",1
+Dolce Gelato,7,"New Delhi, Noida",1
+Khan Chacha,7,New Delhi,1
+Chawla's�_,7,"Gurgaon, New Delhi, Noida",1
+The Beer Cafe,6,"New Delhi, Noida",1
+Moti Mahal Delux Tandoori Trail,6,"Gurgaon, New Delhi, Noida, Ranchi",1
+The Diet Kitchen,6,"Gurgaon, New Delhi",1
+Wrapss,6,New Delhi,1
+Kings Kulfi,6,"Gurgaon, New Delhi, Noida",1
+Biryani Blues,6,"New Delhi, Noida",1
+Farzi Cafe,6,"Dubai, Bangalore, Gurgaon, Mumbai, New Delhi","214, 1"
+TGI Friday's,6,"Sharjah, Chandigarh, Gurgaon, Kolkata, New Delhi","214, 1"
+Punjabi Rasoi,6,"Faridabad, New Delhi",1
+Sanjha Chulha,6,"Faridabad, New Delhi",1
+Mainland China,6,"Bhubaneshwar, Gurgaon, Nagpur, New Delhi, Noida",1
+Goli Vada Pav No. 1,6,"Gurgaon, New Delhi, Noida",1
+Pudding & Pie,6,New Delhi,1
+Cafe Coffee Day - The Lounge,6,New Delhi,1
+Southy,6,New Delhi,1
+Mr. Sub,6,"New Delhi, Noida",1
+Bikaner Sweets & Restaurant,6,"Gurgaon, New Delhi",1
+Al Bake,6,"Faridabad, New Delhi, Noida",1
+Flirty Momo's,5,New Delhi,1
+Viva Hyderabad,5,"Gurgaon, New Delhi",1
+Kake Da Hotel,5,"Gurgaon, New Delhi, Noida",1
+Chili's,5,"Chandigarh, Chennai, Hyderabad, Pune",1
+Kettle & Kegs,5,"Gurgaon, New Delhi, Noida",1
+Pita Pit,5,"Gurgaon, New Delhi, Noida",1
+Swagath,5,"Gurgaon, New Delhi, Noida",1
+The Chinese Hut,5,"New Delhi, Noida",1
+Nukkadwala,5,"Gurgaon, New Delhi",1
+SGF - Spice Grill Flame,5,New Delhi,1
+Punjab Grill,5,"Abu Dhabi, Dehradun, Gurgaon, New Delhi","214, 1"
+Da Pizza Corner,5,New Delhi,1
+Texas Roadhouse,5,"Boise, Davenport, Pocatello, Waterloo, Doha","216, 166"
+Instapizza,5,"Gurgaon, New Delhi, Noida",1
+Aggarwal Sweet Corner,5,"Faridabad, New Delhi",1
+Red Chilli,5,"Faridabad, New Delhi, Noida, Patna",1
+Aggarwal Sweet India,5,New Delhi,1
+Sandoz,5,"New Delhi, Noida",1
+Shree Bikaner Misthan Bhandar,5,"Faridabad, Gurgaon",1
+Nathu's Sweets,5,"New Delhi, Noida",1
+Happy Hakka,5,"Gurgaon, New Delhi, Noida",1
+Cake Point,5,"Gurgaon, New Delhi",1
+Captain Grub,5,"Gurgaon, New Delhi",1
+L'Opera,5,"Gurgaon, New Delhi",1
+Chinese Corner,5,"Gurgaon, New Delhi",1
+The Midnight Heroes,5,New Delhi,1
+Mad Over Donuts,5,"New Delhi, Noida",1
+Nando's,5,"Sharjah, Gurgaon, Ludhiana, New Delhi","214, 1"
+Chai Garam,4,New Delhi,1
+Chai Point,4,Gurgaon,1
+DCK- Dana Choga's Kitchen,4,"Gurgaon, New Delhi, Noida",1
+Bun Intended,4,"Gurgaon, New Delhi",1
+FreshMenu,4,"Gurgaon, New Delhi",1
+Kwality Wall's Swirl's,4,"Gurgaon, Noida",1
+Colonel's Kababz,4,"Gurgaon, New Delhi",1
+Hong Kong Express,4,"Gurgaon, New Delhi",1
+Chawla's 2,4,Noida,1
+AB's - Absolute Barbecues,4,"Bangalore, Chennai, Hyderabad",1
+Hot Pot,4,New Delhi,1
+GoGourmet,4,"Gurgaon, New Delhi",1
+Deez Biryani & Kebabs,4,"Gurgaon, New Delhi, Noida",1
+Bawarchi,4,"Faridabad, New Delhi, Noida",1
+Gola Sizzlers,4,"Gurgaon, New Delhi, Noida",1
+Kathi Junction,4,"Gurgaon, New Delhi, Noida",1
+Chaska,4,New Delhi,1
+Aapki Rasoi,4,"Faridabad, New Delhi",1
+Jamie's Italian,4,"Birmingham, London, Manchester, Sandton","215, 189"
+Jungle Jamboree,4,"Gurgaon, New Delhi, Noida",1
+Nite Bites,4,"Gurgaon, Noida",1
+Burger Xpress,4,"Faridabad, Gurgaon",1
+Meatwale.com,4,"New Delhi, Noida",1
+Momo-Cha,4,Faridabad,1
+Mx Corn,4,"Ghaziabad, Gurgaon, New Delhi, Noida",1
+Nirula's,4,"Faridabad, New Delhi, Noida",1
+Nizam's Kathi Kabab,4,"New Delhi, Noida",1
+Open Oven,4,New Delhi,1
+Pakwan,4,"Gurgaon, New Delhi",1
+Pirates of Grill,4,"Chandigarh, Gurgaon, New Delhi, Noida",1
+Public Cafe,4,Noida,1
+Punjabi Zaika,4,"Gurgaon, New Delhi, Noida",1
+Punjabi's Veg Grill,4,New Delhi,1
+Puri Bakers,4,New Delhi,1
+Qureshi's Kabab Corner,4,"Gurgaon, New Delhi",1
+South Indian Hut,4,New Delhi,1
+Sugar & Spice - Le Marche,4,"Gurgaon, New Delhi",1
+Super Cake Shop,4,Noida,1
+Rainbows,4,New Delhi,1
+Tea Villa Cafe,4,Mumbai,1
+The Coffee Bean & Tea Leaf,4,"New Delhi, Noida",1
+The Kathis,4,"Gurgaon, New Delhi",1
+Applebee's,4,"Abu Dhabi, Dubai, Sharjah, Doha","214, 166"
+Gelato Vinto,4,"Faridabad, New Delhi, Noida",1
+Big Chill,4,New Delhi,1
+Zaika,4,"New Delhi, Noida",1
+Naivedyam,3,New Delhi,1
+BarShala,3,New Delhi,1
+Bunty Dhaba,3,New Delhi,1
+Changezi Chicken,3,New Delhi,1
+New Madras Cafe,3,New Delhi,1
+Defence Bakery,3,"New Delhi, Noida",1
+Doughlicious,3,Gurgaon,1
+Chimney,3,"Faridabad, New Delhi",1
+Niti Shake & Ice Cream Hub,3,New Delhi,1
+Kerala Cafe,3,"New Delhi, Varanasi",1
+Not Just Paranthas,3,"Gurgaon, New Delhi",1
+Chawla's Tandoori Junction,3,New Delhi,1
+Om Sweets & Snacks,3,Gurgaon,1
+Onesta,3,Bangalore,1
+Habibi Express,3,New Delhi,1
+Aggarwal Sweets India,3,"New Delhi, Noida",1
+Little Chef,3,"Kanpur, New Delhi",1
+Palmshore,3,Chennai,1
+Desi Vibes,3,"New Delhi, Noida",1
+Gazebo,3,"Rest of Hawaii, Abu Dhabi, Sharjah","216, 214"
+Chawla's Chic Inn,3,"New Delhi, Noida",1
+Pizza Hub,3,New Delhi,1
+Bats On Delivery,3,"New Delhi, Noida",1
+HuHot Mongolian Grill,3,"Des Moines, Sioux City, Waterloo",216
+Pizza Station,3,New Delhi,1
+Polka Pastry & Snack Bar,3,New Delhi,1
+Captain Bill$ Deliverz,3,Gurgaon,1
+Big Yellow Door,3,New Delhi,1
+Cakes & Bakes,3,New Delhi,1
+Punjab Restaurant,3,"Faridabad, New Delhi, Doha","1, 166"
+La Pino'z Pizza,3,"Ahmedabad, Gurgaon",1
+Punjabi Dhaba,3,New Delhi,1
+Punjabi Pakwaan,3,Noida,1
+Aggarwal Sweet Centre,3,New Delhi,1
+Krispy Kreme,3,"Gurgaon, New Delhi",1
+Cafe Turtle,3,New Delhi,1
+Mamagoto,3,"Gurgaon, New Delhi, Noida",1
+Bikkgane Biryani,3,"Gurgaon, New Delhi, Noida",1
+QD's Restaurant,3,New Delhi,1
+Bake N Shake,3,Bhopal,1
+Radha Swami Shudh Vaishno Dhaba,3,Gurgaon,1
+Amici Cafe,3,"Gurgaon, New Delhi",1
+Kanwarji's,3,New Delhi,1
+Aggarwal Bikaner Sweets,3,New Delhi,1
+Riyaz Biryani Corner,3,"New Delhi, Noida",1
+Roll Club,3,New Delhi,1
+Rollmaal,3,"Gurgaon, New Delhi, Noida",1
+Goosebumps,3,New Delhi,1
+Foodies,3,New Delhi,1
+Flying Cakes,3,"Gurgaon, Noida",1
+Hasty Tasty,3,New Delhi,1
+Chinese Food Corner,3,"New Delhi, Noida",1
+Saravana Bhavan,3,New Delhi,1
+Chinese Food,3,"Gurgaon, New Delhi",1
+Amul Ice-Cream Parlour,3,New Delhi,1
+Shahenshah,3,Noida,1
+Indian Coffee House,3,"Bhopal, New Delhi, Doha","1, 166"
+Shawarma Wala,3,New Delhi,1
+Just Vada Pav,3,New Delhi,1
+D�_ner Grill,3,New Delhi,1
+Side Wok,3,"Gurgaon, New Delhi",1
+Food Plaza,3,"New Delhi, Noida",1
+SodaBottleOpenerWala,3,"Gurgaon, New Delhi, Noida",1
+Midnight Hunger Hub,3,New Delhi,1
+Health Buzzz,3,"New Delhi, Noida",1
+Speedy Chow,3,"Gurgaon, New Delhi, Noida",1
+Sri Balaji,3,New Delhi,1
+KB's Kulfi & Icecream,3,Gurgaon,1
+Street Foods by Punjab Grill,3,"Gurgaon, New Delhi",1
+Foodhall,3,New Delhi,1
+Mitra Da Dhaba,3,New Delhi,1
+Food Scouts,3,New Delhi,1
+Sushiya Express,3,New Delhi,1
+221 B Baker Street,3,Noida,1
+Hira Sweets,3,"New Delhi, Noida",1
+Taco Bell,3,"Chandigarh, Gurgaon, Noida",1
+Talaga Sampireun,3,"Jakarta, Tangerang",94
+Tea Halt,3,Gurgaon,1
+Cafe Delhi Heights,3,"Gurgaon, New Delhi, Noida",1
+Bharat Sweets,3,New Delhi,1
+Hard Rock Cafe,3,"Dubai, Gurgaon, Edinburgh","214, 1, 215"
+The Chai Story,3,New Delhi,1
+The Chaiwalas,3,"Faridabad, Noida",1
+Chaophraya,3,"Birmingham, Edinburgh, Manchester",215
+Breaktym,3,Noida,1
+The Fisherman's Wharf,3,"Goa, Hyderabad",1
+The Golden Dragon,3,"Gurgaon, New Delhi",1
+Movenpick,3,"New Delhi, Noida",1
+Dilli Darbar,3,"Gurgaon, New Delhi",1
+Jaiveer Naan & Chaap,3,New Delhi,1
+Havmor Ice Cream,3,New Delhi,1
+Tikka Junction,3,New Delhi,1
+Tikka Town,3,New Delhi,1
+Hangchuaa's Chinese Food Corner,3,New Delhi,1
+True Blue,3,New Delhi,1
+Joost Juice Bar,3,"New Delhi, Noida",1
+Urban Punjab,3,New Delhi,1
+Veg Ex,3,"Gurgaon, New Delhi",1
+Baked Buns,3,New Delhi,1
+Wah G Wah,3,New Delhi,1
+Biryani By Kilo,3,"Gurgaon, New Delhi, Noida",1
+Wok On Fire,3,"Surat, Vadodara",1
+Mr. Brown,3,"Ghaziabad, New Delhi, Noida",1
+Finger Licious,3,"Faridabad, New Delhi",1
+Muradabadi Shahi Biryani & Chicken Corner,3,New Delhi,1
+Zaffran,3,"Gurgaon, New Delhi",1
+Burger Singh,3,"Gurgaon, New Delhi",1
+Zizo,3,"Gurgaon, New Delhi, Noida",1
+Juice Lounge,2,"Gurgaon, Noida",1
+Dabba Meat,2,Gurgaon,1
+Kebab Gali,2,"Gurgaon, New Delhi",1
+Khana Khazana,2,New Delhi,1
+Bake Club,2,New Delhi,1
+Bobby Tikki Wala,2,New Delhi,1
+Hot Stuff,2,"Allahabad, New Delhi",1
+Embassy,2,New Delhi,1
+Chutneez Restaurant Lounge & Bar,2,New Delhi,1
+Grillz,2,New Delhi,1
+Bake Walkers,2,Noida,1
+Dilli BC,2,New Delhi,1
+JSB Evergreen Snack & Sweets,2,Noida,1
+Cinnabon,2,New Delhi,1
+Bombay Brasserie,2,"Bangalore, Chennai",1
+Baker Street,2,"Noida, Puducherry",1
+Al Zaika,2,New Delhi,1
+Baker's Stop,2,New Delhi,1
+Circus,2,"Gurgaon, New Delhi",1
+Caffe 9,2,New Delhi,1
+Dana Pani,2,New Delhi,1
+Caffe Tonino,2,"Gurgaon, New Delhi",1
+Bakers Oven,2,Gurgaon,1
+Bon Bon Pastry Shop,2,"New Delhi, Noida",1
+Caff�� La Poya,2,Noida,1
+BonJuz,2,New Delhi,1
+Fluffles - The Fluffy Waffle Co.,2,New Delhi,1
+Baking Bad,2,"Gurgaon, New Delhi",1
+Bakingo,2,"Gurgaon, New Delhi",1
+Dilli Light,2,Gurgaon,1
+Chennai Express,2,"Gurgaon, New Delhi",1
+Dilli Rasoi,2,Gurgaon,1
+Grover Sweets,2,New Delhi,1
+Hurry's Paratha,2,Noida,1
+Balaji Dhaba,2,New Delhi,1
+Alaturka,2,New Delhi,1
+Go Kylin,2,"Gurgaon, New Delhi",1
+Clever Fox Cafe,2,New Delhi,1
+Din Tai Fung,2,"Mandaluyong City, Dubai","162, 214"
+Hwealthcafe,2,New Delhi,1
+Cake 24x7,2,Gurgaon,1
+Konetto Pizza,2,Gurgaon,1
+All About Food,2,New Delhi,1
+Frozen Factory,2,"Gurgaon, Lucknow",1
+Essen Foods,2,Noida,1
+Dishoom,2,London,215
+Hyderabad House,2,"Gurgaon, New Delhi",1
+Koyla Kebab,2,New Delhi,1
+Jack Po!tato's,2,"New Delhi, Noida",1
+Golden Bakery,2,New Delhi,1
+Kati Roll Cottage,2,New Delhi,1
+Coco Bambu,2,Bras�_lia,30
+Hotel Malabar,2,New Delhi,1
+Cake Palace,2,New Delhi,1
+Kitchen King,2,New Delhi,1
+Amar Bakery,2,New Delhi,1
+Chick-fil-A,2,"Albany, Davenport",216
+Khidmat,2,"New Delhi, Noida",1
+Evergreen Sweets,2,"New Delhi, Noida",1
+Gulab,2,"Faridabad, New Delhi",1
+Food Express,2,"New Delhi, Noida",1
+Food Factory,2,New Delhi,1
+Brijwasi Restaurant,2,New Delhi,1
+Americana Kitchen and Bar,2,"New Delhi, Noida",1
+Coldpress Company,2,Gurgaon,1
+Kamal's,2,New Delhi,1
+Jahangeer Foods,2,New Delhi,1
+Kolkata Biryani House,2,"New Delhi, Noida",1
+Ammu's South Indian Restaurant,2,Gurgaon,1
+Khalsa Veg Corner,2,New Delhi,1
+Jyoti Sweets,2,New Delhi,1
+Barbeque Ville,2,"Nashik, Pune",1
+Comesum,2,New Delhi,1
+Amritsari Dhaba,2,New Delhi,1
+Gullu's,2,New Delhi,1
+Chili's Grill & Bar,2,"Dalton, Noida","216, 1"
+Brown Town,2,Noida,1
+Cones & Curries,2,New Delhi,1
+Dosa Plaza,2,New Delhi,1
+Kamboj's,2,Noida,1
+Basil Tree,2,"New Delhi, Noida",1
+Khan Chicken Biryani,2,New Delhi,1
+Delhi Biryani Hut,2,"New Delhi, Noida",1
+Anand Sweets,2,New Delhi,1
+Cook Du Kdu,2,"New Delhi, Noida",1
+Delhi Chaat Bhandar,2,New Delhi,1
+Chilli Tadka,2,New Delhi,1
+Delhi Club House,2,"Gurgaon, New Delhi",1
+Harry's Bar + Cafe,2,New Delhi,1
+Kaveri Restaurant And Caterers,2,Ranchi,1
+Gung The Palace,2,"Gurgaon, New Delhi",1
+Angeethi,2,"Gurgaon, Patna",1
+Carl's Jr.,2,"Gurgaon, Noida",1
+Beijing Street,2,New Delhi,1
+Ichiban,2,"Pensacola, New Delhi","216, 1"
+Kolkata Hot Kathi Roll,2,New Delhi,1
+Faaso's,2,"Gurgaon, New Delhi",1
+Beliram Degchiwala,2,New Delhi,1
+Burger Hut,2,Gurgaon,1
+Burger Joint,2,"Gurgaon, New Delhi",1
+Anjlika Pastry Shop,2,New Delhi,1
+China Hot Pot,2,"Faridabad, Noida",1
+Ankur Family Restaurant,2,New Delhi,1
+Drifters Cafe,2,Gurgaon,1
+China Hut,2,"Gurgaon, New Delhi",1
+Fabulous Cake Bites,2,New Delhi,1
+Gupta Ji Ka Dhaba,2,New Delhi,1
+Gupta Chat Corner,2,New Delhi,1
+Bengal Sweet Corner,2,New Delhi,1
+Jain Restaurant,2,"New Delhi, Noida",1
+Country Curries,2,New Delhi,1
+Drool Waffles,2,New Delhi,1
+China Garden,2,New Delhi,1
+Lasha Chinese Food,2,New Delhi,1
+Ceviche Tapas Bar & Restaurant,2,Tampa Bay,216
+Druk,2,New Delhi,1
+Invitation,2,"Faridabad, New Delhi",1
+10 Downing Street,2,"Bhopal, Indore",1
+Laxmi Ice Cream,2,New Delhi,1
+Lazeez Restaurant,2,New Delhi,1
+Le Chef,2,New Delhi,1
+Let's Noodle,2,"Ghaziabad, Noida",1
+Liquid,2,"Kanpur, New Delhi",1
+Litti.In,2,New Delhi,1
+Kolkata Kathi Roll,2,New Delhi,1
+Little Italy,2,"Nashik, Vadodara",1
+Los Agaves,2,Davenport,216
+MR.D - Deliciousness Delivered,2,New Delhi,1
+Joey's Pizza,2,Mumbai,1
+Made In Punjab,2,"Gurgaon, Noida",1
+Madhuvan Chinese Fast Food,2,New Delhi,1
+Delight Express,2,Gurgaon,1
+Madras Coffee House,2,"Gurgaon, Noida",1
+Madras Dosa & Chinese,2,New Delhi,1
+Maggi Point,2,"Faridabad, New Delhi",1
+Magic Masala,2,New Delhi,1
+Mahi Rasoi,2,"New Delhi, Noida",1
+Anupam Sweets,2,New Delhi,1
+Fast Trax,2,New Delhi,1
+Manohar Bikkaneri,2,New Delhi,1
+Manohar Dairy And Restaurant,2,Bhopal,1
+Matchbox,2,"Gurgaon, New Delhi",1
+Chaap Point,2,New Delhi,1
+Hornbill,2,New Delhi,1
+Mellow Mushroom,2,"Augusta, Columbus",216
+Metro Dhaba,2,"Gurgaon, Noida",1
+Metro Fast Food,2,New Delhi,1
+Miam,2,New Delhi,1
+Midnight Hunger,2,"Gurgaon, New Delhi",1
+Hawkers,2,New Delhi,1
+Mirchievous,2,Noida,1
+Mithaas,2,Noida,1
+Mithaas Sweets,2,Noida,1
+Crazy Noodles,2,Noida,1
+Mitthu Tikki Wala,2,New Delhi,1
+Bhappe Di Hatti,2,New Delhi,1
+Mogambo Kitchen,2,Gurgaon,1
+Moksha,2,New Delhi,1
+Mom's Kitchen,2,"Faridabad, Gurgaon",1
+Dunkin Donuts,2,"Dehradun, Kanpur",1
+Momos House,2,New Delhi,1
+Moon Bite,2,"New Delhi, Noida",1
+Mother's Kitchen,2,"Faridabad, Noida",1
+Fat Lulu's,2,"Gurgaon, New Delhi",1
+Chai Mantra,2,New Delhi,1
+Moti Mahal Delux- Legendary Culinary,2,"New Delhi, Noida",1
+Imly,2,"New Delhi, Noida",1
+Mr. Baker's,2,New Delhi,1
+Arabian Delites,2,New Delhi,1
+Mr. Momo,2,New Delhi,1
+Bhimsain's Bengali Sweet House,2,New Delhi,1
+Muffins,2,New Delhi,1
+Munch Nation,2,New Delhi,1
+Chai Thela,2,Noida,1
+Murliwala Bakers,2,New Delhi,1
+Arabian Nites,2,"Gurgaon, New Delhi",1
+Mysore Cafe,2,"New Delhi, Surat",1
+Nagpal's,2,New Delhi,1
+34 Parkstreet Lane,2,New Delhi,1
+Chinese Fast Food,2,"Gurgaon, New Delhi",1
+Nanking,2,"Mysore, New Delhi",1
+Bhoj Restaurant,2,"Aurangabad, New Delhi",1
+Natural Ice Cream,2,New Delhi,1
+Naturals Ice Cream,2,New Delhi,1
+Nawabi Mughlai Zaika,2,Noida,1
+Nazeer Delicacies,2,New Delhi,1
+D�_vero��lu,2,Ankara,208
+New Kadimi,2,New Delhi,1
+Imperfecto,2,"New Delhi, Noida",1
+New Punjabi Khana,2,New Delhi,1
+New Town Cafe - Park Plaza,2,"Gurgaon, Noida",1
+New Zaika,2,"Gurgaon, New Delhi",1
+Night Food Delivery,2,"New Delhi, Noida",1
+Night Food Xprs,2,"Gurgaon, Noida",1
+Night Munchers,2,"New Delhi, Noida",1
+Hunger Strike,2,"New Delhi, Noida",1
+Chinese Hot,2,"New Delhi, Noida",1
+EDC Mania,2,New Delhi,1
+Chalte Firte Momos & Special Foods,2,New Delhi,1
+Kanha Sweets,2,"Amritsar, New Delhi",1
+Nooba,2,Gurgaon,1
+4700BC Popcorn,2,New Delhi,1
+Garam Dharam,2,New Delhi,1
+Nutritious Nation,2,New Delhi,1
+OCD - Online Cake Delivery,2,New Delhi,1
+Oberoi Biryani,2,New Delhi,1
+Oberoi's,2,New Delhi,1
+Oh Buoy,2,Noida,1
+Oh! Calcutta,2,"Gurgaon, New Delhi",1
+Olive Bistro,2,"Gurgaon, Hyderabad",1
+Big Biryani,2,Noida,1
+Garam Masala,2,"Faridabad, New Delhi",1
+Chinese King,2,New Delhi,1
+Organic Express,2,"Gurgaon, New Delhi",1
+Otik Cake Shop,2,"New Delhi, Noida",1
+Out Of The Box,2,New Delhi,1
+Crudo Juicery,2,Gurgaon,1
+Paapi Paet,2,New Delhi,1
+Hunger's Hub,2,Noida,1
+Crust N Cakes,2,Gurgaon,1
+Pandey Chinese Hut,2,New Delhi,1
+Pandit Ji Ki Apni Rasoi,2,New Delhi,1
+Papa Buns,2,New Delhi,1
+Papa Veg Chinese Food,2,New Delhi,1
+Paradise,2,"Allahabad, Chennai",1
+Paramjeet Machi Wala,2,New Delhi,1
+Pasta Hub,2,New Delhi,1
+Pasta Hut,2,New Delhi,1
+Pastry Palace,2,New Delhi,1
+Patiala Shahi,2,"Gurgaon, New Delhi",1
+Pebble Street,2,New Delhi,1
+Perch Wine & Coffee Bar,2,New Delhi,1
+Perfect Bake,2,Faridabad,1
+Pho King Awesome,2,New Delhi,1
+Granite City Food & Brewery,2,"Cedar Rapids/Iowa City, Davenport",216
+6 Pack Momos,2,New Delhi,1
+Big Dragon,2,New Delhi,1
+Pitstop,2,"New Delhi, Noida",1
+Pizza Day,2,New Delhi,1
+Pizza Diet,2,New Delhi,1
+Big Fat Sandwich,2,New Delhi,1
+Garden Hut,2,New Delhi,1
+Hot & Spicy,2,"Gurgaon, Noida",1
+Pizza King,2,"Gurgaon, New Delhi",1
+KC Bakers,2,"Gurgaon, Noida",1
+Pizza Yum,2,New Delhi,1
+Cafe Brown Sugar,2,New Delhi,1
+Prince Chaat Corner,2,New Delhi,1
+Desi Tadka,2,"Faridabad, New Delhi",1
+Big Wong XL,2,"Gurgaon, Noida",1
+Puja Sandwich House,2,New Delhi,1
+Cafe Buddy's,2,"New Delhi, Noida",1
+Bijoli Grill,2,New Delhi,1
+Punjabee's Darbar,2,New Delhi,1
+Punjabi By Nature,2,"New Delhi, Noida",1
+Ashok Meat Wala,2,New Delhi,1
+Punjabi Chicken,2,New Delhi,1
+Ashoka Restaurant,2,"Faridabad, Nagpur",1
+Cafe Coffee Day The Square,2,New Delhi,1
+Garota de Ipanema,2,Rio de Janeiro,30
+Bikaner Kesarvala,2,New Delhi,1
+La Americana,2,New Delhi,1
+Bikaner Misthan Bhandar,2,"Faridabad, Gurgaon",1
+Burgrill,2,"Chandigarh, New Delhi",1
+Gymkhana,2,"London, Doha","215, 166"
+Qureshi Kabab Corner,2,New Delhi,1
+A Piece of Paris,2,"Gurgaon, New Delhi",1
+Raasta,2,"Gurgaon, New Delhi",1
+Kesarwa Bakez,2,Noida,1
+Bikaner Sweets & Bakers,2,"Faridabad, New Delhi",1
+Raj Rasoi,2,"New Delhi, Patna",1
+Raj Restaurant,2,Gurgaon,1
+Rajdhani Restaurant,2,New Delhi,1
+Rajshree,2,New Delhi,1
+Ram Chinese Food,2,New Delhi,1
+Ramesh Vaishno Dhaba,2,New Delhi,1
+Rasoi,2,"Gurgaon, New Delhi",1
+Rasoi - The Indian Zaika,2,New Delhi,1
+Firangi Bake,2,Gurgaon,1
+Red Mango,2,"Gurgaon, New Delhi",1
+Reena Restaurant,2,Noida,1
+Relax Xpress,2,New Delhi,1
+AB's Absolute Barbecues,2,Dubai,214
+Rhinehart's Oyster Bar,2,Augusta,216
+Asian Haus,2,"Gurgaon, New Delhi",1
+Riyaz Chicken Corner,2,New Delhi,1
+Chao Cart,2,New Delhi,1
+Roll Corner,2,New Delhi,1
+Rolling Beans,2,Noida,1
+Bikaner's,2,Noida,1
+Kake Da Dhaba,2,Noida,1
+Roti Aur Boti,2,New Delhi,1
+Royal Spice,2,"New Delhi, Noida",1
+Royale Bakers,2,Noida,1
+Hot Cherries,2,"Gurgaon, New Delhi",1
+Sadda Adda,2,Noida,1
+Sagar Dhaba,2,Noida,1
+Bikano Chat Cafe,2,"New Delhi, Noida",1
+San Carlo,2,"Birmingham, Manchester",215
+Hungry - I,2,Noida,1
+Sandwich King,2,"New Delhi, Noida",1
+Au Bon Pain,2,Gurgaon,1
+Cafe Diva,2,New Delhi,1
+Habibi,2,New Delhi,1
+Dev Food,2,Noida,1
+Say Cheese,2,New Delhi,1
+Sbarro,2,"New Delhi, Noida",1
+Senorita's,2,New Delhi,1
+Sethi's The Cake Shop,2,New Delhi,1
+Choco Kraft,2,New Delhi,1
+Shake Square,2,New Delhi,1
+Shalimar Vyanjan,2,New Delhi,1
+Italiano,2,Gurgaon,1
+Shamji Sweets,2,Gurgaon,1
+Shankar Fast Food,2,"New Delhi, Noida",1
+Shawarma King's,2,New Delhi,1
+Aap Ki Khatir,2,New Delhi,1
+Aureo Dine & Bake House,2,Noida,1
+Shree Durga Dosa,2,New Delhi,1
+First Eat,2,Gurgaon,1
+Shri Ram Restaurant,2,Gurgaon,1
+Shyam Sweets,2,"Gurgaon, New Delhi",1
+Sibang Bakery,2,Gurgaon,1
+Effingut Brewerkz,2,Pune,1
+Silantro Fil-Mex,2,"Pasig City, Quezon City",162
+Singh Chicken,2,New Delhi,1
+Singz,2,New Delhi,1
+Eggers Madhouse,2,Gurgaon,1
+Smaaash,2,"Gurgaon, Noida",1
+Smoke House Deli,2,New Delhi,1
+Snack Junction,2,New Delhi,1
+Snack Shack,2,"Gurgaon, New Delhi",1
+Snacks Point,2,"New Delhi, Noida",1
+Biryani Art,2,Gurgaon,1
+Sonya Bakery Cafe,2,Gurgaon,1
+South Cafe,2,New Delhi,1
+South Indian Cafe,2,New Delhi,1
+South Indian Corner,2,New Delhi,1
+Dezertfox,2,New Delhi,1
+Biryani Bot,2,"Faridabad, New Delhi",1
+Soya Bite's,2,New Delhi,1
+Spanish Delights,2,New Delhi,1
+Special Chicken Biryani,2,New Delhi,1
+Biryani Express,2,"Gurgaon, New Delhi",1
+Spice Route,2,"Nashik, Puducherry",1
+SpiceKlub,2,"Dubai, Mumbai","214, 1"
+Spooky Sky,2,New Delhi,1
+Fish Streat,2,Jakarta,94
+Standard Sweets,2,"New Delhi, Noida",1
+Biryani Vice,2,Noida,1
+Stop My Starvation,2,New Delhi,1
+Street Cafe,2,New Delhi,1
+Biryaniwala,2,New Delhi,1
+Kumar Pastry Shop,2,New Delhi,1
+Green Chilli,2,New Delhi,1
+Sumo Sushi,2,New Delhi,1
+Kake Di Hatti,2,New Delhi,1
+Super Snacks,2,New Delhi,1
+Suruchi,2,"Faridabad, New Delhi",1
+Fit Bites,2,Noida,1
+D Food,2,New Delhi,1
+Syall Kotian Da Dhaba,2,New Delhi,1
+Hot Joint Fast Food,2,New Delhi,1
+Adarsh Kulfi,2,Noida,1
+Green Leaf,2,"Gurgaon, Mysore",1
+Tamura,2,New Delhi,1
+Tandoori Junction,2,"New Delhi, Noida",1
+Tandoori Tadka,2,New Delhi,1
+Taste of India,2,"Cedar Rapids/Iowa City, New Delhi","216, 1"
+Green Restaurant,2,Noida,1
+Tea Trails,2,"Noida, Vizag",1
+Haldiram Bhujiawala,2,New Delhi,1
+Teddy Boy,2,"New Delhi, Pune",1
+Baba Chicken Ludhiana Wale,2,New Delhi,1
+The Artful Baker,2,New Delhi,1
+The Bake Studio,2,"Nashik, New Delhi",1
+The Barbeque Company,2,New Delhi,1
+Chokola,2,"Gurgaon, New Delhi",1
+The Belgian Fries Company,2,"Gurgaon, New Delhi",1
+The Big Chill Cakery,2,"New Delhi, Noida",1
+The Big Scoop,2,"Ghaziabad, Noida",1
+The Blue Tandoor,2,New Delhi,1
+The Breakfast Club,2,"Gurgaon, London","1, 215"
+The Cafe,2,"Des Moines, New Delhi","216, 1"
+The Cake Shop,2,"New Delhi, Noida",1
+Green Valley Chinese Food,2,Noida,1
+Adyar Ananda Bhavan,2,New Delhi,1
+The Chatter House,2,New Delhi,1
+The Cheesecake Factory,2,"Abu Dhabi, Dubai",214
+The Chef,2,"New Delhi, Noida",1
+The China Town,2,New Delhi,1
+The Chocolate Room,2,"Faridabad, New Delhi",1
+Kulcha King,2,"Faridabad, New Delhi",1
+The Crab Shack,2,"Savannah, Wellington City","216, 148"
+The Creamery,2,"Surat, Cape Town","1, 189"
+The Culinary Pitaara,2,New Delhi,1
+Ghar Ka Khana,2,"New Delhi, Noida",1
+The Dosa King,2,"Ghaziabad, New Delhi",1
+Chauhan Hotel,2,"Gurgaon, Noida",1
+The Flying Saucer Cafe,2,New Delhi,1
+Halki Aanch,2,Gurgaon,1
+The Great Kabab Factory,2,"New Delhi, Noida",1
+The Junkyard Cafe,2,New Delhi,1
+Fresh Meat CO,2,New Delhi,1
+The Kitchen,2,Noida,1
+The Mad Teapot/The Wishing Chair,2,"Gurgaon, New Delhi",1
+Black Pepper,2,"Noida, Surat",1
+The Mirch Masala,2,New Delhi,1
+The National,2,"Athens, Johannesburg","216, 189"
+The Night Owl,2,New Delhi,1
+The Pint Room,2,"Gurgaon, New Delhi",1
+The Pirates Of China Town,2,New Delhi,1
+The Roll Van,2,Noida,1
+The Square Meal,2,"New Delhi, Noida",1
+The Tandoor,2,New Delhi,1
+The Taste,2,"New Delhi, Noida",1
+Aggarwal Bikaneri Sweets,2,New Delhi,1
+Theos,2,Noida,1
+Flavors Of London,2,New Delhi,1
+Fresh n Refresh,2,New Delhi,1
+Da Pizza Zone,2,"Faridabad, New Delhi",1
+Timboo Cafe,2,Ankara,208
+Tipu Sultan,2,"New Delhi, Birmingham","1, 215"
+Town Hall,2,"Gurgaon, New Delhi",1
+Flavours,2,"Gurgaon, New Delhi",1
+Aggarwal Sweet & Bakers,2,New Delhi,1
+Truffles,2,"Bangalore, Gurgaon",1
+Chawla Family Restaurant,2,New Delhi,1
+Twigly,2,Gurgaon,1
+Twisted Tacos,2,New Delhi,1
+U Like,2,New Delhi,1
+Underdoggs Sports Bar & Grill,2,"Guwahati, Lucknow",1
+Urban Dhaba,2,"Gurgaon, New Delhi",1
+High On Burgers,2,New Delhi,1
+VadaPav 'n' Frankie,2,New Delhi,1
+Vadapav Junction,2,New Delhi,1
+Vaishno Punjabi Dhaba,2,New Delhi,1
+Vaishno Rasoi,2,New Delhi,1
+Bikaner Rasoi,2,New Delhi,1
+Flavours Kitchen,2,New Delhi,1
+WTF - World's Tastiest Food,2,Noida,1
+Wagh Bakri Tea Lounge,2,New Delhi,1
+Chawla's,2,New Delhi,1
+Aggarwal Sweets & Restaurant,2,"Gurgaon, New Delhi",1
+Wai Yu Mun Ching,2,Gurgaon,1
+Weird Time Food,2,"Gurgaon, New Delhi",1
+Wendy's,2,"Gurgaon, Noida",1
+Whatslife.in,2,Noida,1
+Wheelyz,2,New Delhi,1
+Whipped,2,New Delhi,1
+Wild Chef House,2,Noida,1
+Aggarwal Sweets Centre,2,"Faridabad, New Delhi",1
+Wood Box Cafe,2,New Delhi,1
+Blue Tokai Coffee Roasters,2,New Delhi,1
+Aggarwal's Sweets Paradise,2,New Delhi,1
+Yadav Sweets,2,New Delhi,1
+Chawla's Tandoori Xpress,2,New Delhi,1
+Yo! Dimsum,2,Gurgaon,1
+Yomo-Your Only Momo Outlet,2,Gurgaon,1
+Yumm Biryani,2,Noida,1
+ZASTY,2,Gurgaon,1
+Zaaika Junction,2,New Delhi,1
+Hungry Minister,2,Noida,1
+Chawlas 2,2,New Delhi,1
+Zaika Kathi Rolls,2,"New Delhi, Noida",1
+Chawnsan Chef,2,New Delhi,1
+Zooby's Kitchen,2,"New Delhi, Noida",1
+bu��no,2,Gurgaon,1

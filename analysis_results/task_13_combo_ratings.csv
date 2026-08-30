@@ -1,0 +1,91 @@
+Cuisine_Combo,Avg_Rating,Count,Std_Rating
+Modern Indian,4.345,11,0.408
+Indian,4.25,18,0.467
+Seafood,4.114,14,0.493
+"Cafe, Continental, Italian",4.111,18,0.285
+Thai,4.1,16,0.379
+"American, Burger",4.069,16,0.338
+"Japanese, Sushi",4.06,20,0.479
+"Bakery, Cafe, Desserts",4.027,11,0.352
+"Cafe, Desserts",3.973,11,0.377
+Italian,3.95,50,0.418
+"Cafe, Italian",3.933,12,0.45
+American,3.921,29,0.521
+Asian,3.907,15,0.689
+"Cafe, Continental",3.867,12,0.429
+Mexican,3.85,34,0.354
+"Asian, Chinese, Thai",3.774,19,0.458
+"Cafe, Tea",3.768,19,0.291
+Japanese,3.756,16,0.619
+Continental,3.745,20,0.405
+"Italian, Pizza",3.738,42,0.496
+"Bakery, Cafe",3.738,16,0.426
+"Asian, Chinese",3.723,13,0.634
+"Continental, Italian, North Indian",3.683,29,0.426
+"Chinese, Japanese, Thai",3.673,11,0.516
+"Beverages, Desserts",3.642,12,0.392
+"Continental, Healthy Food",3.64,10,0.295
+"Cafe, Fast Food",3.639,18,0.431
+"Burger, Desserts, Fast Food",3.632,19,0.145
+"Cafe, Chinese, North Indian",3.621,14,0.526
+"Chinese, Continental, Italian, North Indian",3.605,37,0.493
+"Asian, Continental, North Indian",3.6,19,0.33
+Desserts,3.598,40,0.547
+"Continental, Italian",3.584,19,0.426
+"Continental, North Indian",3.576,38,0.497
+"Chinese, Fast Food, Italian, North Indian",3.558,12,0.476
+"Chinese, Italian, North Indian",3.517,29,0.384
+"Chinese, Thai",3.514,51,0.365
+"Biryani, Mughlai, North Indian",3.507,14,0.391
+"Fast Food, Italian",3.483,12,0.364
+"Chinese, Desserts, Fast Food, Mithai, North Indian, South Indian, Street Food",3.48,15,0.369
+"Bakery, Desserts, Fast Food",3.473,66,0.44
+"Chinese, Continental, Mughlai, North Indian",3.454,13,0.424
+Pizza,3.441,34,0.651
+"Burger, Fast Food",3.441,95,0.355
+Beverages,3.438,39,0.357
+Ice Cream,3.438,45,0.536
+"Desserts, Ice Cream",3.435,92,0.434
+Cafe,3.43,252,0.503
+"Bakery, Desserts",3.413,126,0.437
+"Chinese, Continental, North Indian",3.408,95,0.506
+"Biryani, Mughlai",3.406,16,0.411
+Healthy Food,3.392,12,0.326
+Street Food,3.391,95,0.391
+"American, Fast Food",3.386,22,0.505
+Mughlai,3.356,48,0.402
+"Bakery, Chinese, Fast Food",3.34,10,0.288
+"American, Burger, Fast Food",3.321,14,0.82
+"Beverages, Fast Food",3.295,42,0.464
+Fast Food,3.289,228,0.44
+"Mughlai, North Indian",3.284,332,0.479
+Biryani,3.283,23,0.323
+"Bakery, Fast Food",3.281,86,0.443
+"North Indian, Street Food",3.279,28,0.453
+South Indian,3.278,81,0.494
+Finger Food,3.277,43,0.415
+"Fast Food, Street Food",3.262,16,0.429
+Bakery,3.227,130,0.341
+Chinese,3.227,224,0.485
+"Fast Food, North Indian",3.204,90,0.374
+North Indian,3.182,492,0.429
+"Mithai, North Indian, South Indian, Street Food",3.182,11,0.296
+"Chinese, Tibetan",3.15,14,0.282
+"Mithai, Street Food",3.148,81,0.385
+"Chinese, North Indian, South Indian",3.134,95,0.448
+Mithai,3.122,37,0.376
+"Fast Food, North Indian, Raw Meats",3.113,48,0.244
+"Chinese, North Indian",3.111,462,0.441
+"Chinese, Fast Food, North Indian, South Indian",3.108,26,0.401
+"Fast Food, Italian, Pizza",3.108,39,0.487
+"Chinese, Mughlai, North Indian",3.107,258,0.449
+"Chinese, Fast Food, North Indian",3.095,87,0.391
+"North Indian, South Indian",3.089,36,0.408
+"Chinese, Fast Food",3.076,107,0.408
+"Biryani, North Indian",3.058,26,0.593
+"Chinese, Mithai, North Indian, South Indian, Street Food",3.053,15,0.488
+"Chinese, South Indian",3.033,33,0.284
+"Fast Food, Pizza",3.031,121,0.475
+"Fast Food, North Indian, South Indian",3.023,13,0.354
+"American, Fast Food, Healthy Food, Salad",3.003,61,0.472
+"Fast Food, Raw Meats",2.989,27,0.178

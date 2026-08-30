@@ -1,0 +1,142 @@
+City,Average_Rating,Restaurant_Count
+Inner City,4.9,2
+Quezon City,4.8,1
+Makati City,4.65,2
+Pasig City,4.633333333333334,3
+Mandaluyong City,4.625,4
+Beechworth,4.6,1
+London,4.535,20
+Taguig City,4.525,4
+Secunderabad,4.5,2
+Lincoln,4.5,1
+Tagaytay City,4.5,1
+Rio de Janeiro,4.489473684210526,19
+Orlando,4.475,20
+Tampa Bay,4.41,20
+Rest of Hawaii,4.41,20
+Palm Cove,4.4,1
+Tanunda,4.4,1
+Bangalore,4.375,20
+Dubai,4.37,20
+Pasay City,4.366666666666667,3
+Jakarta,4.35625,16
+Hyderabad,4.344444444444445,18
+Chennai,4.3149999999999995,20
+Ankara,4.305,20
+Tangerang,4.300000000000001,2
+Vineland Station,4.3,1
+Vernonia,4.3,1
+Mohali,4.3,1
+Abu Dhabi,4.3,20
+Sandton,4.3,11
+Randburg,4.3,1
+Clatskanie,4.3,1
+��stanbul,4.292857142857143,14
+Auckland,4.275,20
+Boise,4.26,20
+Kolkata,4.255,20
+San Juan City,4.25,2
+Wellington City,4.25,20
+Goa,4.245,20
+Des Moines,4.235,20
+Pune,4.220000000000001,20
+Panchkula,4.2,1
+Athens,4.2,20
+Johannesburg,4.2,6
+Bandung,4.2,1
+Pensacola,4.2,20
+Lucknow,4.1952380952380945,21
+Guwahati,4.190476190476191,21
+Pretoria,4.1899999999999995,20
+Cedar Rapids/Iowa City,4.165,20
+Ahmedabad,4.161904761904762,21
+Savannah,4.154999999999999,20
+S��o Paulo,4.152941176470588,17
+Coimbatore,4.135,20
+Jaipur,4.13,20
+Augusta,4.13,20
+Davenport,4.127777777777777,18
+Macon,4.115,20
+Cape Town,4.11,20
+Dalton,4.11,20
+Trentham East,4.1,1
+East Ballina,4.1,1
+Huskisson,4.1,1
+Edinburgh,4.09,20
+Mumbai,4.085,20
+Kochi,4.08,20
+Doha,4.0600000000000005,20
+Chandigarh,4.050000000000001,18
+Dehradun,4.05,20
+Manchester,4.045,20
+Gainesville,4.035,20
+Columbus,4.029999999999999,20
+Sharjah,4.029999999999999,20
+Vadodara,4.025,20
+Vizag,4.005,20
+Princeton,4.0,1
+Bhubaneshwar,3.9809523809523806,21
+Ludhiana,3.9799999999999995,20
+Indore,3.97,20
+Agra,3.965,20
+Nagpur,3.965,20
+Bhopal,3.95,20
+Surat,3.935,20
+Weirton,3.9,1
+Birmingham,3.8736842105263154,19
+Colombo,3.87,20
+Bogor,3.85,2
+Kanpur,3.815,20
+Middleton Beach,3.8,1
+Santa Rosa,3.8,2
+Lakes Entrance,3.8,1
+Hepburn Springs,3.8,2
+Sioux City,3.7649999999999997,20
+Mangalore,3.745,20
+Puducherry,3.7299999999999995,20
+Valdosta,3.715,20
+Phillip Island,3.7,1
+Chatham-Kent,3.7,1
+Fernley,3.7,1
+Inverloch,3.7,1
+Forrest,3.7,1
+Mysore,3.6950000000000003,20
+Amritsar,3.6857142857142855,21
+Bras�_lia,3.6789473684210527,19
+Pocatello,3.668421052631579,19
+Waterloo,3.65,20
+Lakeview,3.6,1
+Dicky Beach,3.6,1
+Lorn,3.6,1
+Ojo Caliente,3.6,1
+Monroe,3.6,1
+Victor Harbor,3.6,1
+Singapore,3.575,20
+Albany,3.5549999999999997,20
+Dubuque,3.535,20
+Nashik,3.5200000000000005,20
+Varanasi,3.5100000000000002,20
+Flaxton,3.5,1
+Macedon,3.5,1
+Armidale,3.5,1
+Ranchi,3.4549999999999996,20
+Patna,3.4549999999999996,20
+Penola,3.4,1
+Miller,3.4,1
+Allahabad,3.3950000000000005,20
+Aurangabad,3.375,20
+Gurgaon,3.330674157303371,890
+Yorkton,3.3,1
+Potrero,3.3,1
+New Delhi,3.297381422924901,4048
+Balingup,3.2,1
+Winchester Bay,3.2,1
+Noida,3.159626436781609,696
+Faridabad,3.1033112582781457,151
+Cochrane,3.1,1
+Ghaziabad,3.1,23
+Consort,3.0,1
+Mayfield,2.9,1
+Paynesville,2.6,1
+Montville,2.4,1
+Mc Millan,2.4,1
